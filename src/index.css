@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#root {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  width: 100%;
+}
+
+svg path,
+svg polyline,
+svg line,
+svg * {
+  pointer-events: all !important;
+    cursor: pointer;
+    transition: filter 0.6s ease, opacity 0.6s ease, stroke-width 0.6s ease; /* sporije i glađe */
+}
